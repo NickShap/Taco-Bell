@@ -1,0 +1,21 @@
+.accordion-body {
+  background-color: rgb(25, 177, 144);
+}
+body {
+  background-image: url("img/taco.png");
+}
+font-face {
+  font-family: 'Alegreya SC';
+  font-style: normal;
+  font-weight: 400;
+}
+.accordion-button:not(.collapsed) {
+        color: var(--bs-accordion-active-color);
+    background-color: #1a417d;
+}
+.accordion-button{
+    background-color: #cd4b4b;
+}
+h1{
+    text-align: center;
+}
